@@ -1,4 +1,4 @@
-* [Home](Home)
+* [Project](Project)
 
 * [Motivation](Motivation)
 
