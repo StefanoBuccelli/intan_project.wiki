@@ -1,5 +1,3 @@
-### Motivation ###
-
 This was all started by trying to create a better method to conduct real-time, neural-activity-dependent stimulation.
 Because the stimulus artifact causes saturation of the hardware amplifiers, often a simple thresholding method
 is insufficient for the detection of events of interest in neurophysiological recordings (such as spikes). 
