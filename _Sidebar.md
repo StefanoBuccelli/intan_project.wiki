@@ -14,3 +14,4 @@
     
     * [HPF](one_pole_HPF)
 
+    * [Window Spike Detection](window_simulink)
