@@ -8,7 +8,7 @@ This repository includes:
 * C++/Qt code for the modified RhythmStim [software interface](SW-GUI) to the [OpalKelly XEM 6000 series FPGA](https://www.opalkelly.com/products/xem6010/ "Opal Kelly") used to run the serial parallel interface (SPI) to the [Intan](http://www.intantech.com/) analog-to-digital converter (ADC) integrated circuit.
 * [Verilog code](SW-FPGA) for modifying FPGA hardware communication and updates from the OpalKelly USB interface, as well as implementing new state machine and filtering logic for improved artifact rejection and use of LFP for adaptive neuromodulation.
 * [Debugging](debugging) sub-folder with some Matlab/Simulink code and a little bit of sample data for characterizing performance and the new filter and state machine performance.
-* A sub-folder with [documentation](doc) from [Intan](http://www.intantech.com/downloads.html  "Intan Downloads") for convenience.
+* A sub-folder with [documentation](https://github.com/StefanoBuccelli/intan_project/tree/master/doc) from [Intan](http://www.intantech.com/downloads.html  "Intan Downloads") for convenience.
 
 
 ### Significance ###
