@@ -8,6 +8,6 @@ This model was created to better understand the window discriminator algorithm i
 ![alt text](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/FSM_stateflow_window_discriminator.png)
 
 ### This is the output of the model
-![alt text](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/Window_discriminator_simulink.png)
+![alt text](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/results_window_simulink.png)
 
 On the left the spikes detected and aligned. On the right the Simulink scope with all the main parameters useful to understand if the algorithm was well designed.
