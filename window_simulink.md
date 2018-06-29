@@ -1,5 +1,5 @@
 # Window discriminator model on Simulink
-This model was created to better understand the window discriminator algorithm implemented in Verilog.
+This model [window_discriminator_3](https://github.com/StefanoBuccelli/intan_project/blob/master/debugging/simulink/window_discriminator_3.slx) was created to better understand the window discriminator algorithm implemented in Verilog.
 
 ### This is the model
 ![alt text](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/Window_discriminator_simulink.png)
