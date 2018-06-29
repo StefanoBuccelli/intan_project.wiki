@@ -10,5 +10,7 @@
 
     * [Custom Architecture](sandboxed-contributions)
 
+* [Debugging](Debugging)
+    
     * [HPF](HPF)
 
