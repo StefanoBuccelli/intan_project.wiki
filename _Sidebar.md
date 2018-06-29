@@ -1,11 +1,11 @@
-[Home](Home)
+* [Home](Home)
 
-[Motivation](Motivation)
+* [Motivation](Motivation)
 
-[Goals](Goals)
+* [Goals](Goals)
 
-[SW-GUI](SW-GUI)
+* [SW-GUI](SW-GUI)
 
-[SW-FPGA](SW-FPGA)
+* [SW-FPGA](SW-FPGA)
 
-    [Architecture](sandboxed contributions)
+    * [Custom Architecture](sandboxed-contributions)
