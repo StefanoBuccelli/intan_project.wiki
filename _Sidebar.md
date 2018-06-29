@@ -12,5 +12,5 @@
 
 * [Debugging](Debugging)
     
-    * [HPF](one pole HPF)
+    * [HPF](HPF)
 
