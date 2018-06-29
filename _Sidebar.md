@@ -9,3 +9,6 @@
 * [SW-FPGA](SW-FPGA)
 
     * [Custom Architecture](sandboxed-contributions)
+
+    * [HPF](HPF)
+
