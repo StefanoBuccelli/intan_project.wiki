@@ -4,4 +4,6 @@
 
 [Goals](Goals)
 
-    - **prova3**
+[SW-GUI](SW-GUI)
+
+[SW-FPGA](SW-FPGA)
