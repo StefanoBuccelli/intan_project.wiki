@@ -1,5 +1,7 @@
 * [Home](Home)
 
-* [Motivation & Goals](Motivation & Goals)
+* [Motivation](Motivation)
+
+* [Goals](Goals)
 
     - **prova3**
