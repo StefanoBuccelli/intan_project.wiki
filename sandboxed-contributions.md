@@ -65,7 +65,10 @@ No instruction yet, because nothing to do :(
 ![](https://github.com/StefanoBuccelli/intan_project/blob/sandboxed-contributions/doc/Images/New_custom_architecture.png)
 
 
-  
+## RTL ( Register Transfer Level ) graphical representation of the custom architecture module.
+![](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/cust_architecture_RTL.PNG)
+
+
 ---  
  
 
