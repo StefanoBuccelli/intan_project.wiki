@@ -113,10 +113,12 @@ YB: Project name, computing module name, and so, are not definitive, you can sug
 ### Feature requests ###
 
 * [Filters](#Filters "precision on filter design")
-* [Spike_Detection](#Spike detection "precision on spike detection")
-* [Output_Events](#Output events "how and were should event triggers be output ?")
+* [Spike Detection](#Spike_Detection "precision on spike detection")
+* [Output Events](#Output_Events "how and were should event triggers be output ?")
 
 #### Filters ####
+The module *HP_filter* reproduces the original HPF filter which is applied on the analog outputs. Might be interesting 
+to test it extensively.
 
 #### Spike Detection ####
 
