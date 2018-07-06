@@ -56,7 +56,30 @@ Bits | Name           | Signification
 
 #### PipeIn / PipeOut instruction set ####
 
-No instruction yet, because nothing to do :(
+
+command set:
+
+| group | command | signification |
+| ----  | ----    | ---- |
+| 0x0000 | | idle, no command (repeat 3 times if not aware of the receiver state)|
+| 0x01-- | |  single word commands |
+| | 0x0100 | **(not implemented yet)** get architecture version (major) |
+| | 0x0101 | **(not implemented yet)** get architecture version (minor) |
+| | 0x0102 | **(not implemented yet)** read last error |
+| 0x02-- | | two words commands |
+| | 0x0200 + *coeff* | set filter 1 coefficient |
+| | ... | |
+| | 0x0210 + *chan*  | **(not implemented yet)** select channel to trigger output 0
+| | 0x0211 + *chan*  | **(not implemented yet)** select channel to trigger output 1
+| | 0x0212 + *chan*  | **(not implemented yet)** select channel to trigger output 2
+| | 0x0213 + *chan*  | **(not implemented yet)** select channel to trigger output 3
+| | 0x0214 + *chan*  | **(not implemented yet)** select channel to trigger output 4
+| | 0x0215 + *chan*  | **(not implemented yet)** select channel to trigger output 5
+| | 0x0216 + *chan*  | **(not implemented yet)** select channel to trigger output 6
+| | 0x0217 + *chan*  | **(not implemented yet)** select channel to trigger output 7
+| | 0x0218 + *length*| **(not implemented yet)** set length of stimulation trigger (in microseconds) |
+| 0x03-- | | next group of commands |
+
 
 
 ## Actual architecture
