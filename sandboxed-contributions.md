@@ -6,7 +6,7 @@
 * [Features](#Features "added computation features")  
 * [Configuration](#Configuration "How to use the new features from the host computer")
 * [Architecture](#Architecture "computation organization")
-* [Remarks](#Development remarks "internal development discussions")
+* [Remarks](#Development_remarks "internal development discussions")
 
 
 ## FSM ##
@@ -113,8 +113,8 @@ YB: Project name, computing module name, and so, are not definitive, you can sug
 ### Feature requests ###
 
 * [Filters](#Filters "precision on filter design")
-* [Spike detection](#Spike detection "precision on spike detection")
-* [Output events](#Output events "how and were should event triggers be output ?")
+* [Spike_detection](#Spike detection "precision on spike detection")
+* [Output_events](#Output events "how and were should event triggers be output ?")
 
 #### Filters ####
 
