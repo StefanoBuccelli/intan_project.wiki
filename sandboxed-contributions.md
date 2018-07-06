@@ -108,13 +108,13 @@ There is no computation implemented in *cust_arch* today, there is no architectu
 ---
 ## Development remarks ##
 
-YB: Project name, computing module name, and so, are not definitive, you can suggest any name you feel more appropriate to be affordable by the average enthousiast electrophysiologist.
+YB: Project name, computing module name, and so, are not definitive, you can suggest any name you feel more appropriate to be used by the average enthousiast electrophysiologist.
 
 ### Feature requests ###
 
 * [Filters](#Filters "precision on filter design")
-* [Spike_detection](#Spike detection "precision on spike detection")
-* [Output_events](#Output events "how and were should event triggers be output ?")
+* [Spike_Detection](#Spike detection "precision on spike detection")
+* [Output_Events](#Output events "how and were should event triggers be output ?")
 
 #### Filters ####
 
