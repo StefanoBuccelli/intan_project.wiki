@@ -49,9 +49,8 @@ Bits  | Name           | Signification
 Bits | Name           | Signification
 ---- | ----           | -------------
 9-0  | FIFO_dat       | number of elements in the PipeOut FIFO
-10   | ERR_input      | if set, *cust_arch* module did not receive data as expected. Some more elaborate command should give more details. Should be cleared by specific command.
-10   | ERR_instr      | if set, *cust_arch* module did not understand a PipeIn command. Should be cleared by specific command.
-15-12 | -             | No idea of what could be interesting to output
+10   | ERR_instr      | **(not implemented yet)** if set, *cust_arch* module did not understand a PipeIn command. Should be cleared by specific command.
+15-11 | -             | No idea of what could be interesting to output
 
 
 #### PipeIn / PipeOut instruction set ####
@@ -63,9 +62,9 @@ command set:
 | ----  | ----    | ---- |
 | 0x0000 | | idle, no command (repeat 3 times if not aware of the receiver state)|
 | 0x01-- | |  single word commands |
-| | 0x0100 | **(not implemented yet)** get architecture version (major) |
-| | 0x0101 | **(not implemented yet)** get architecture version (minor) |
-| | 0x0102 | **(not implemented yet)** read last error |
+| | 0x0100 | get architecture version (major) |
+| | 0x0101 | get architecture version (minor) |
+| | 0x0102 | read last error |
 | 0x02-- | | two words commands |
 | | 0x0200 + *coeff* | set filter 1 coefficient |
 | | ... | |
@@ -78,6 +77,7 @@ command set:
 | | 0x0216 + *chan*  | **(not implemented yet)** select channel to trigger output 6
 | | 0x0217 + *chan*  | **(not implemented yet)** select channel to trigger output 7
 | | 0x0218 + *length*| **(not implemented yet)** set length of stimulation trigger (in microseconds) |
+| | 0x0219 + *mask*  | **(not implemented yet)** force stimulation trigger on selected ouputs |
 | 0x03-- | | next group of commands |
 
 
