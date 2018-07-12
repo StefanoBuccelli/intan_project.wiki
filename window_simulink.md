@@ -4,6 +4,9 @@ This model [window_discriminator_3](https://github.com/StefanoBuccelli/intan_pro
 ### This is the model
 ![alt text](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/Window_discriminator_simulink.png)
 
+### This is the logic before the state machine
+![alt text](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/Logic_before_fsm.png)
+
 ### This is the state machine, implemented with stateflow
 ![alt text](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/FSM_stateflow_window_discriminator.png)
 
