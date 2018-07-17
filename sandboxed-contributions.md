@@ -91,6 +91,8 @@ command set:
 ## RTL ( Register Transfer Level ) graphical representation of the custom architecture module.
 ![](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/cust_architecture_RTL.PNG)
 
+## HP filter pipeline
+![](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/pipeline_cust_HP_filter.PNG)
 
 ---  
  
