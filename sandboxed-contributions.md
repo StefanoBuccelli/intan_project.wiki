@@ -76,8 +76,8 @@ command set:
 | | 0x0215 + *chan*  | **(not implemented yet)** select channel to trigger output 5
 | | 0x0216 + *chan*  | **(not implemented yet)** select channel to trigger output 6
 | | 0x0217 + *chan*  | **(not implemented yet)** select channel to trigger output 7
-| | 0x0218 + *length*| **(not implemented yet)** set length of stimulation trigger (in microseconds) |
-| | 0x0219 + *mask*  | **(not implemented yet)** force stimulation trigger on selected ouputs |
+| | 0x0218 + *length*| set length of stimulation trigger (in microseconds) |
+| | 0x0219 + *mask*  | force stimulation trigger on selected ouputs |
 | 0x03-- | | next group of commands |
 
 
