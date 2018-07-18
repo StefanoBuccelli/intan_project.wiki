@@ -118,7 +118,7 @@ YB: Project name, computing module name, and so, are not definitive, you can sug
 * [Output Events](#Output_Events "how and were should event triggers be output ?")
 
 #### Filters ####
-The module *HP_filter* reproduces the original HPF filter which is applied on the analog outputs. Might be interesting 
+The module [*HP_filter*](Custom_HP_filter) reproduces the original HPF filter which is applied on the analog outputs. Might be interesting 
 to test it extensively.
 
 #### Spike Detection ####
