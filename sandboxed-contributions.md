@@ -78,7 +78,7 @@ command set:
 | | 0x0217 + *chan*  | **(not implemented yet)** select channel to trigger output 7
 | | ... | |
 | | 0x0220 + *length*| set length of stimulation trigger (in microseconds) |
-| | 0x0221 + *mask*  | **(not implemented yet)** enable stimulation triggers on selected ouputs |
+| | 0x0221 + *mask*  | enable stimulation triggers on selected ouputs |
 | | 0x0222 + *mask*  | force stimulation trigger on selected ouputs |
 | 0x03-- | | next group of commands |
 
