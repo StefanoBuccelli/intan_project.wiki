@@ -10,13 +10,10 @@ The purpose of this pipeline is to increase the throughput of the module.
 A test bench is also associated to this module.
 It reads data from a txt file (raw_data_bin.txt) which contains 6.67seconds (@30kHz, i.e. 200001 samples) of activity. The output of the test (i.e. the output of the filter) is saved in a different txt file (output.txt). Both the txt files have the same format: 16bits, in binary notation; this is the same format that the FPGA faces.
 
-# Simulation when no filter is applied
-![](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/HP_filter_tb_no_filter.PNG)
-the output is equal to the input just with a delay of 3 clock cycles.
-
 # Simulation when a one-pole HP filter @300Hz is applied
-![](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/HP_filter_tb_filter_300.PNG)
-output values are different now.
+![](hhttps://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/simulation_correct_maybe.PNG)
+
+output values from the testbench that so far can be found in the IIT branch.
 
 # Comparison between original and filtered data
 ![](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/HP_filter_tb_filter_300_signals.PNG)
