@@ -20,8 +20,6 @@ output values from the testbench that so far can be found in the IIT branch.
 
 Offline HP filtered data and the retrieved from testbench are almost perfectly overlapping.
 
-Using this [matlab code](https://github.com/StefanoBuccelli/intan_project/blob/master/debugging/Matlab/Cust_HP_filter_tb/check_cust_HP_filter_tb.m) we were able to save the input file that is taken by the test bench, load the output file and plot it.
-
 # Power spectrum comparison
 ![](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/power%20spectrum%20comparison_correct.PNG)
 
