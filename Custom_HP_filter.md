@@ -23,5 +23,11 @@ output values are different now.
 
 Using this [matlab code](https://github.com/StefanoBuccelli/intan_project/blob/master/debugging/Matlab/Cust_HP_filter_tb/check_cust_HP_filter_tb.m) we were able to save the input file that is taken by the test bench, load the output file and plot it.
 
+# comparison between power spectrum of different signal
+![](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/power%20spectrum%20comparison_correct.PNG)
+
+Raw data has an high power on low frequency (<300Hz). The output of the cust_HP_filter module, the offline one-pole HP filter and the saved analog output look very similar in terms of attenuation at low frequency. 
+
+
 
 
