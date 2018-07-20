@@ -16,7 +16,9 @@ It reads data from a txt file (raw_data_bin.txt) which contains 6.67seconds (@30
 output values from the testbench that so far can be found in the IIT branch.
 
 # Comparison between original and filtered data
-![](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/HP_filter_tb_filter_300_signals.PNG)
+![](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/signal%20comparison.PNG)
+
+Offline HP filtered data and the retrieved from testbench are almost perfectly overlapping.
 
 Using this [matlab code](https://github.com/StefanoBuccelli/intan_project/blob/master/debugging/Matlab/Cust_HP_filter_tb/check_cust_HP_filter_tb.m) we were able to save the input file that is taken by the test bench, load the output file and plot it.
 
