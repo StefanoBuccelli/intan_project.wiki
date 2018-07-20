@@ -11,7 +11,7 @@ A test bench is also associated to this module.
 It reads data from a txt file (raw_data_bin.txt) which contains 6.67seconds (@30kHz, i.e. 200001 samples) of activity. The output of the test (i.e. the output of the filter) is saved in a different txt file (output.txt). Both the txt files have the same format: 16bits, in binary notation; this is the same format that the FPGA faces.
 
 # Simulation when a one-pole HP filter @300Hz is applied
-![](hhttps://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/simulation_correct_maybe.PNG)
+![](https://github.com/StefanoBuccelli/intan_project/blob/master/doc/Images/simulation_correct_maybe.PNG)
 
 output values from the testbench that so far can be found in the IIT branch.
 
