@@ -90,7 +90,7 @@ command set:
 | | 0x0236 + *thresh*  | threshold 3 |
 | | 0x0237 + *max/min* | # of first (bits 7-0) and last (bits 15-8) sample on which to apply threshold 3 |
 | | 0x0238 + *thresh*  | Thresholds configuration (from 7 to 0) : en3 - abov3 - en2 - abov2 - en1 - abov1 - en0 - abov0 |
-| | 0x0239 + *sample*  | the number of the sample at which result is output |
+| | 0x0239 + *sample*  | the number of the sample at which result is output (bits 7 to 0) |
 | 0x03-- | | next group of commands |
 
 
