@@ -80,8 +80,18 @@ command set:
 | | 0x0220 + *length*| set length of stimulation trigger (in microseconds) |
 | | 0x0221 + *mask*  | enable stimulation triggers on selected ouputs |
 | | 0x0222 + *mask*  | force stimulation trigger on selected ouputs |
+| | ... | |
+| | 0x0230 + *thresh*  | threshold 0 |
+| | 0x0231 + *max/min* | # of first (bits 7-0) and last (bits 15-8) sample on which to apply threshold 0 |
+| | 0x0232 + *thresh*  | threshold 1 |
+| | 0x0233 + *max/min* | # of first (bits 7-0) and last (bits 15-8) sample on which to apply threshold 1 |
+| | 0x0234 + *thresh*  | threshold 2 |
+| | 0x0235 + *max/min* | # of first (bits 7-0) and last (bits 15-8) sample on which to apply threshold 2 |
+| | 0x0236 + *thresh*  | threshold 3 |
+| | 0x0237 + *max/min* | # of first (bits 7-0) and last (bits 15-8) sample on which to apply threshold 3 |
+| | 0x0238 + *thresh*  | Thresholds configuration (from 7 to 0) : en3 - abov3 - en2 - abov2 - en1 - abov1 - en0 - abov0 |
+| | 0x0239 + *sample*  | the number of the sample at which result is output |
 | 0x03-- | | next group of commands |
-
 
 
 ## Actual architecture
